@@ -1,0 +1,15 @@
+Proteins in file: 10013
+Filter 1 (>=2 valid values in >=1 group): 9936  (slides: 9,936)
+Filter 2 (+ >=2 peptides): 8724  (slides: 8,724)
+Per-sample log2 medians (range): 16.76 - 17.27
+Imputed values: 10236 of 157032 (6.5%)
+ANOVA significant (perm FDR < 0.01, S0 = 0.5): 2608
+   (plain ANOVA p < 0.05: 7300)
+Day 3 BMV vs CK: up 0, down 0 (perm FDR < 0.05, S0 = 0.1);  with |log2FC|>=1: up 0, down 0
+Day 5 BMV vs CK: up 4534, down 1580 (perm FDR < 0.05, S0 = 0.1);  with |log2FC|>=1: up 2461, down 597
+Day 7 BMV vs CK: up 4702, down 1641 (perm FDR < 0.05, S0 = 0.1);  with |log2FC|>=1: up 2130, down 660
+eBayes prior: d0 = 1.59, s0^2 = 0.0376 (residual df = 12)
+Day 3 moderated t: BH<0.05 -> 1124;  BH<0.05 & |log2FC|>=1 -> up 249, down 58
+Day 5 moderated t: BH<0.05 -> 5487;  BH<0.05 & |log2FC|>=1 -> up 2271, down 573
+Day 7 moderated t: BH<0.05 -> 5189;  BH<0.05 & |log2FC|>=1 -> up 1868, down 602
+saved to /projects/Intro2GDS/YuwenRootScope_2026/Barley_proteomics/results

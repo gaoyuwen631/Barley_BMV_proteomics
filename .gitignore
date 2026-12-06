@@ -1,0 +1,13 @@
+# local Python packages installed with pip --target (recreate with: pip install -r requirements.txt)
+pylib/
+__pycache__/
+*.pyc
+
+# input data is not distributed with this repository (unpublished lab data)
+*.raw
+VT_Barley_proteomics_summary_*.xlsx
+
+# large public file, re-downloaded by scripts/00_download_annotation.sh
+annotation/go-basic.obo
+
+.DS_Store

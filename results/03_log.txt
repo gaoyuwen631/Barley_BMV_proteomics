@@ -1,0 +1,27 @@
+Enrichment backgrounds: {'BP': 5395, 'CC': 5057, 'MF': 6055, 'KEGG': 2826}
+Heatmap clusters:
+  C1 n=116: Age-related (CK declines 3→7 d)
+  C2 n=484: Down in BMV 5–7 d
+  C3 n=954: Up in BMV 5–7 d
+  C4 n=1054: Up in BMV 5–7 d + rises with age
+Venn sizes: {'up_D3': 249, 'down_D3': 58, 'up_D5': 2271, 'down_D5': 573, 'up_D7': 1868, 'down_D7': 602, 'up_all3days': 54, 'down_all3days': 1, 'up_D5+D7_only': 1289, 'down_D5+D7_only': 304, 'up_D3_only': 126}
+Representative proteins: [('Chitinase (PR3/PR4)', 'A0A8I6XH01'), ('β-1,3-glucanase (PR2)', 'A0A8I6XHA6'), ('Thaumatin / PR5', 'A0A8I6X7D5'), ('Lipoxygenase (LOX)', 'A0A8I6Y7M9'), ('Syntaxin PEN1/SYP121-122', 'Q6X9V9'), ('Chlorophyll a/b-binding (LHCB)', 'F2CXX0')]
+Significant terms (FDR < 0.05) per set and ontology:
+O                                     BP  CC  MF  KEGG
+Set                                                   
+C1_Age-related (CK declines 3→7 d)     2   6  15     0
+C2_Down in BMV 5–7 d                 135  25  31    12
+C3_Up in BMV 5–7 d                    61  17  29     7
+C4_Up in BMV 5–7 d + rises with age   70  70  14     8
+Heatmap_DOWN_all(BMV5-7)             135  25  31    12
+Heatmap_UP_all(BMV5-7)                88  72  16    13
+down_D3                                0   0   4     2
+down_D5                              102  19  42    12
+down_D5+D7_only                       80  17  21     5
+down_D7                              109  17  39     7
+up_D3                                  0   2   0     3
+up_D3_only                             1   0   2     0
+up_D5                                 90  68  26    10
+up_D5+D7_only                         55  20  30    10
+up_D7                                 72  17  39     8
+up_all3days                           23   0  11     0

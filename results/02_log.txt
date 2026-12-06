@@ -1,0 +1,6 @@
+Protein groups: 8724
+  mapped to MorexV3 gene : 7751 (88.8%)
+  with >=1 GO term       : 6947 (79.6%)
+  with Arabidopsis ortholog: 5977 (68.5%)
+  GO annotations (propagated): 212028; unique terms: 6179
+  with >=1 KEGG pathway  : 2826 (32.4%); pathways: 154
