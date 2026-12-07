@@ -48,8 +48,8 @@ There are 18 LC-MS runs, processed in Spectronaut. The third CK7 sample is named
 ## 4. How to run
 
 ```bash
-git clone https://github.com/gaoyuwen631/<repository-name>.git
-cd <repository-name>
+git clone https://github.com/gaoyuwen631/Barley_BMV_proteomics.git
+cd Barley_BMV_proteomics
 pip install -r requirements.txt            # Python >= 3.10
 
 # put the input Excel next to the repository folder, or give its path:
